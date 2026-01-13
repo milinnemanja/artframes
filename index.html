@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ARTFRAMES</title>
+
+  <!-- Logo font (BBH Bartle) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- Mobile menu -->
+    <input type="checkbox" id="navToggle" class="nav-toggle" aria-hidden="true" />
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-row">
+        <a class="logo bbh-bartle-regular" href="#">ARTFRAMES</a>
+
+        <!-- Mobile hamburger -->
+        <label class="hamburger" for="navToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </label>
+      </div>
+
+      <!-- Desktop info row -->
+      <div class="info-row">
+        <div class="menu-block">
+          <div class="kicker">GENERAL&nbsp;&nbsp;MENU</div>
+          <nav class="menu" aria-label="Primary navigation">
+            <a href="#">HOME</a>
+            <a href="#">INDEX</a>
+            <a href="#">WORKS</a>
+            <a href="#">ABOUT</a>
+            <a href="#">CAREERS</a>
+            <a href="#">JOURNAL</a>
+            <a href="#">CONTACT</a>
+          </nav>
+        </div>
+
+        <div class="office-block">
+          <div class="kicker">MAIN OFFICE</div>
+          <div class="mono">
+            3411 South La Cienega Boulevard,<br>
+            Los Angeles, CA 90016<br>
+            MONDAY - FRIDAY, 10:00 / 19:00
+          </div>
+        </div>
+
+        <div class="contact-block mono">
+          artframes@gmail.com<br>
+          +1 213-328-6225
+        </div>
+      </div>
+
+      <!-- Mobile top info -->
+      <div class="mobile-office">
+        <div class="kicker">MAIN OFFICE</div>
+        <div class="mono">
+          3411 South La Cienega Boulevard,<br>
+          Los Angeles, CA 90016<br>
+          MONDAY - FRIDAY, 10:00 / 19:00
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile slide-over menu -->
+    <div class="mobile-drawer" aria-hidden="true">
+      <div class="drawer-panel" role="dialog" aria-label="Menu">
+        <div class="drawer-top">
+          <div class="drawer-title mono">MENU</div>
+          <label class="drawer-close" for="navToggle" aria-label="Close menu">✕</label>
+        </div>
+
+        <nav class="drawer-links mono" aria-label="Mobile navigation">
+          <a href="#">HOME</a>
+          <a href="#">INDEX</a>
+          <a href="#">WORKS</a>
+          <a href="#">ABOUT</a>
+          <a href="#">CAREERS</a>
+          <a href="#">JOURNAL</a>
+          <a href="#">CONTACT</a>
+        </nav>
+
+        <div class="drawer-divider"></div>
+
+        <div class="drawer-contact mono">
+          artframes@gmail.com<br>
+          +1 213-328-6225
+        </div>
+      </div>
+
+      
+      <label class="drawer-backdrop" for="navToggle" aria-label="Close menu"></label>
+    </div>
+
+    <!-- Gallery -->
+    <main class="main">
+      <section class="gallery" aria-label="Featured works">
+        <!-- Replace these with your real files in /Images -->
+        <figure class="card c1">
+          <img src="/Images/first.png" alt="Work 1">
+        </figure>
+
+        <figure class="card c2">
+          <img src="Images/second.png" alt="Work 2">
+        </figure>
+
+        <figure class="card c3">
+          <img src="Images/third.png" alt="Work 3">
+        </figure>
+
+        <figure class="card c4">
+          <img src="Images/forth.png" alt="Work 4">
+        </figure>
+
+        <figure class="card c5">
+          <img src="Images/fifth.png" alt="Work 5">
+        </figure>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-left mono">ARTFRAMES®&nbsp;&nbsp;2026&nbsp;ALL RIGHTS RESERVED. CREATED BY NEMANJA MILIN</div>
+
+        <a class="footer-center mono" href="#">PRIVACY POLICY</a>
+
+        <div class="footer-right mono">
+          <a href="#">INSTAGRAM</a>
+          <a href="#">LINKEDIN</a>
+          <a href="#">GITHUB</a>
+        </div>
+      </div>
+
+      <!-- Mobile footer -->
+      <div class="footer-mobile">
+        <div class="footer-logo bbh-bartle-regular">ARTFRAMES</div>
+
+        <div class="footer-social mono">
+          <a href="#">INSTAGRAM</a>
+          <a href="#">LINKEDIN</a>
+          <a href="#">GITHUB</a>
+        </div>
+
+        <a class="footer-privacy mono" href="#">PRIVACY POLICY</a>
+
+        <div class="footer-copy mono">ARTFRAMES®&nbsp;&nbsp;2026&nbsp;ALL RIGHTS RESERVED. CREATED BY NEMANJA MILIN.</div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
